@@ -1,5 +1,8 @@
 Welcome to the UMD Culture Lab Threat Measure wiki!
 
+## Poster
+[![SPSP Poster, August 2019](https://github.com/sneheshs/threat_measure/blob/master/docs/2019-Summer-SPSP-Poster.png)](https://github.com/sneheshs/threat_measure/blob/master/docs/2019-Summer-SPSP-Poster.pdf)
+
 ## References
 1. Gelfand, M. J., Raver, J. L., Nishii, L., Leslie, L. M., Lun, J., Lim, B. C., ... & Aycan, Z. (2011). Differences between tight and loose cultures: A 33-nation study. _science, 332_(6033), 1100-1104.
 
